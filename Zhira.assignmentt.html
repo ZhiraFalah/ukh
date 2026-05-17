@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movies</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      background-color: #0d0d0d;
+    }
+
+    .movie-img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .movie-card {
+      transition: 0.1;
+    }
+
+    .movie-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .section-title {
+      color: #f39c12;
+      font-weight: bold;
+    }
+
+    .custom-navbar {
+      background-color: #000;
+    }
+
+    .custom-footer {
+      background-color: #000;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg custom-navbar py-3 fixed-bottom">
+  <div class="container">
+    <span class="navbar-brand text-light fw-bold fs-3">Movies</span>
+
+    <div class="ms-auto">
+      <button class="btn btn-outline-warning btn-sm">Home</button>
+      <button class="btn btn-outline-warning btn-sm">Movies</button>
+      <button class="btn btn-outline-warning btn-sm">Series</button>
+      <button class="btn btn-outline-warning btn-sm">Trending</button>
+      <button class="btn btn-outline-warning btn-sm">Favorites</button>
+      <button class="btn btn-outline-warning btn-sm">Contact</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-5">
+
+  <!-- TRENDING -->
+  <h5 class="section-title text-uppercase mb-4">Trending</h5>
+   <div class=" bg-dark">
+    
+  <div class="row g-4 mb-5">
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./9.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Scarface</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./2.webp" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Inception</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./4.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Joker</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./3.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Batman</h6>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TOP RATED -->
+  <h5 class="section-title text-uppercase mb-4">Top Rated</h5>
+  <div class="row g-4 mb-5">
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./5.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Godfather</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./6.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Titanic</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="10.webp" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Avatar</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card bg-dark text-light border-0 shadow movie-card">
+        <img src="./8.jpeg" class="card-img-top movie-img">
+        <div class="card-body text-center">
+          <h6 class="fw-bold">Interstellar</h6>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<footer class="border-top text-center py-3 text-muted">
+    <div class="bg-dark text-light border-0 col-md-0">
+      <small>&copy; 2026 Movies website All rights reserved</small>
+</footer>
+</body>
+
+</html>
